@@ -1,0 +1,819 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@700&display=swap" rel="stylesheet">
+<title>Loqsat - Connecting Every Satellite</title>
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+  background-color: var(--color-background);
+  padding-top: 14px;
+  padding-bottom: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.header-logo img {
+  width: 84px;
+  height: 44px;
+}
+.header-nav {
+  display: flex;
+  gap: 32px;
+  font-size: 18px;
+}
+.header-nav a {
+  transition: color 0.3s ease;
+}
+.header-nav a:hover {
+  color: var(--color-primary);
+}
+.header-actions .btn {
+  padding: 4px 10px;
+  width: 69px;
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  display: flex;
+  align-items: center;
+  min-height: 900px;
+  background-image: url('images/f2136070a0cbe847ba335c1c405f67b2da99ac47.png');
+  background-size: cover;
+  background-position: center;
+  padding-top: 72px; /* Header height */
+  padding-bottom: 72px;
+  box-sizing: border-box;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 560px;
+}
+.hero-title {
+  font-size: 84px;
+  line-height: 1.1;
+  letter-spacing: -0.84px;
+}
+.hero-subtitle {
+  font-size: 20px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 80vh;
+  }
+  .hero-title {
+    font-size: 56px;
+  }
+  .hero-subtitle {
+    font-size: 18px;
+  }
+}
+
+/* CSS for section section:reimagining */
+.reimagining-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: center;
+}
+.reimagining-heading {
+  font-size: 60px;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+}
+.reimagining-text {
+  font-size: 20px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .reimagining-heading {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:problem */
+.problem-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+.problem-heading {
+  font-size: 60px;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+.problem-text {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.problem-list {
+  display: flex;
+  gap: 24px;
+  margin-top: 24px;
+}
+.problem-list-item {
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .problem-heading {
+    font-size: 40px;
+  }
+  .problem-list {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:solution */
+.solution-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: center;
+}
+.solution-heading {
+  font-size: 48px;
+  line-height: 1.2;
+  letter-spacing: -0.48px;
+}
+.solution-text {
+  font-size: 20px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .solution-heading {
+    font-size: 36px;
+  }
+}
+
+/* CSS for section section:why-us */
+.why-us-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.why-us-title {
+  font-size: 48px;
+  line-height: 1.2;
+  letter-spacing: -0.48px;
+  max-width: 768px;
+}
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  width: 100%;
+}
+.why-us-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+.why-us-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+.why-us-item-title {
+  font-size: 32px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.why-us-item-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 1024px) {
+  .why-us-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
+  }
+}
+@media (max-width: 768px) {
+  .why-us-title {
+    font-size: 36px;
+  }
+  .why-us-grid {
+    grid-template-columns: 1fr;
+  }
+  .why-us-item-title {
+    font-size: 28px;
+  }
+}
+
+/* CSS for section section:possibilities */
+.possibilities-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.possibilities-title-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 768px;
+}
+.possibilities-title {
+  font-size: 60px;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+  margin-top: 8px;
+}
+.possibilities-subtitle {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.possibilities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  width: 100%;
+}
+.possibility-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 16px;
+}
+.possibility-card-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 8px;
+}
+.possibility-card-title {
+  font-size: 32px;
+  line-height: 1.3;
+  letter-spacing: -0.32px;
+}
+.possibility-card-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 1024px) {
+  .possibilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
+  }
+}
+@media (max-width: 768px) {
+  .possibilities-title {
+    font-size: 40px;
+  }
+  .possibilities-grid {
+    grid-template-columns: 1fr;
+  }
+  .possibility-card-title {
+    font-size: 28px;
+  }
+}
+
+/* CSS for section section:empowering */
+.empowering-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+}
+.empowering-heading {
+  font-size: 48px;
+  line-height: 1.2;
+  letter-spacing: -0.48px;
+}
+.empowering-text {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.empowering-list {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+  width: 100%;
+}
+.empowering-list-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.empowering-item-title {
+  font-size: 26px;
+  line-height: 1.4;
+  letter-spacing: -0.26px;
+}
+.empowering-list-item p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .empowering-heading {
+    font-size: 36px;
+  }
+  .empowering-list {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:revolutionizing */
+.revolutionizing-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.revolutionizing-top {
+  display: flex;
+  gap: 80px;
+}
+.revolutionizing-top-left, .revolutionizing-top-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.revolutionizing-heading {
+  font-size: 60px;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+}
+.revolutionizing-text {
+  font-size: 20px;
+  line-height: 1.5;
+  padding-top: 40px;
+}
+@media (max-width: 1024px) {
+  .revolutionizing-top {
+    flex-direction: column;
+    gap: 32px;
+    text-align: center;
+  }
+  .revolutionizing-text {
+    padding-top: 0;
+  }
+}
+@media (max-width: 768px) {
+  .revolutionizing-heading {
+    font-size: 40px;
+  }
+}
+.revolutionizing-bottom-image {
+  display: flex;
+  justify-content: center;
+}
+
+.revolutionizing-bottom-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+/* CSS for section section:cta */
+.cta-section {
+  padding-top: 112px;
+  padding-bottom: 112px;
+  background-image: url('images/3a7ab2eafa8068f8ac2a8c7aacfbaf103828d99e.png');
+  background-size: cover;
+  background-position: center;
+}
+.cta-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 768px;
+  margin: 0 auto;
+}
+.cta-heading {
+  font-size: 60px;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+}
+.cta-text {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.cta-content .btn {
+  padding: 6px 12px;
+}
+@media (max-width: 768px) {
+  .cta-heading {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:contact */
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact-title-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-heading {
+  font-size: 60px;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+}
+.contact-subtitle {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+.contact-item-title {
+  font-size: 40px;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+}
+.contact-item-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.contact-link {
+  font-size: 18px;
+  line-height: 1.5;
+  text-decoration: underline;
+}
+@media (max-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 64px;
+  }
+  .contact-item {
+    align-items: center;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .contact-heading {
+    font-size: 40px;
+  }
+  .contact-item-title {
+    font-size: 32px;
+  }
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  background-color: var(--color-background);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.footer-logo img {
+  width: 84px;
+  height: 44px;
+}
+.footer-main-links {
+  display: flex;
+  gap: 32px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.footer-social a {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+.footer-divider {
+  border: none;
+  height: 2px;
+  background-color: var(--color-text);
+  opacity: 0.1;
+  margin: 0;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  font-size: 16px;
+}
+.footer-legal-links {
+  display: flex;
+  gap: 24px;
+}
+@media (max-width: 1024px) {
+  .footer-top, .footer-bottom {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .footer-main-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 24px;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-content">
+      <a href="#" class="header-logo">
+        <img src="images/77d65058135d7ccb57437ecd260b11a1b6764dc2.png" alt="Company Logo">
+      </a>
+      <nav class="header-nav">
+        <a href="#hero">Home</a>
+        <a href="#problem">Why Loqsat</a>
+        <a href="#revolutionizing">How it works</a>
+        <a href="#possibilities">Solutions</a>
+        <a href="#why-us">Use Cases</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary">Contact</a>
+      </div>
+    </div>
+  </div>
+</header>
+<section id="hero" class="hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">Connecting Every Satellite.<br>One Unified Network.</h1>
+      <p class="hero-subtitle">Loqsat is the mesh network for orbit.<br><br>Satellites of any size, mission, or owner can now talk, share data, and coordinate in real time.<br><br>One protocol. Global coverage. True collaboration.</p>
+    </div>
+  </div>
+</section>
+<section id="reimagining" class="section">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="reimagining-image">
+        <img src="images/4bf8abe05265cb8d9119e86ed20a86e69a37c39a.png" alt="Reimagining Satellite Communication" style="border-radius: 16px;">
+      </div>
+      <div class="reimagining-content">
+        <h2 class="reimagining-heading">Reimagining Satellite Communication</h2>
+        <p class="reimagining-text">Traditional satellite networks are slow, closed, and disconnected.<br><br>Loqsat replaces that with a mesh-based system built for speed, interoperability, and real-time data sharing between satellites, no matter who built them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="problem" class="section">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="problem-content">
+        <p class="tagline">The Problem</p>
+        <h2 class="problem-heading">Satellites Don’t Talk to Each Other</h2>
+        <p class="problem-text">Most satellites operate in isolation, unable to share data or coordinate across constellations. This lack of communication leads to duplicated efforts, missed observations, and rising mission costs.</p>
+        <div class="problem-list">
+          <div class="problem-list-item">
+            <p>Disconnected fleets reduce collaboration and slow down critical response times.</p>
+          </div>
+          <div class="problem-list-item">
+            <p>Lack of integration makes real-time coordination between missions nearly impossible.</p>
+          </div>
+        </div>
+      </div>
+      <div class="problem-image">
+        <img src="images/0c596b14090707f7a25b229cbfa52eb89392a765.png" alt="Disconnected satellites" style="border-radius: 16px;">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="solution" class="section section-bg-dark-blue">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="solution-image">
+        <img src="images/4ed340d84c23710116b5ef4d4744902ec4591872.png" alt="Satellites syncing in orbit" style="border-radius: 16px;">
+      </div>
+      <div class="solution-content">
+        <h2 class="solution-heading">Satellites That Talk. Missions That Sync.</h2>
+        <p class="solution-text">Loqsat turns isolated satellites into a self-organizing network. Our mesh layer enables real-time data sharing and task coordination in orbit, no ground stations required.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="why-us" class="section">
+  <div class="container">
+    <div class="why-us-container">
+      <h2 class="why-us-title text-center">Why This Changes Everything<br>A New Era for Satellite Collaboration</h2>
+      <div class="why-us-grid">
+        <div class="why-us-item">
+          <img src="images/9203_62547.svg" alt="CubeSat icon" class="why-us-icon">
+          <h3 class="why-us-item-title">For CubeSat Teams</h3>
+          <p class="why-us-item-text">Instantly expand your mission’s reach and capabilities</p>
+        </div>
+        <div class="why-us-item">
+          <img src="images/9203_62559.svg" alt="Space Agency icon" class="why-us-icon">
+          <h3 class="why-us-item-title">For Space Agencies</h3>
+          <p class="why-us-item-text">Coordinate and share data across partners with minimal friction.</p>
+        </div>
+        <div class="why-us-item">
+          <img src="images/9203_62571.svg" alt="Constellation icon" class="why-us-icon">
+          <h3 class="why-us-item-title">Constellation Operators</h3>
+          <p class="why-us-item-text">Monetize excess bandwidth and reduce redundancy.</p>
+        </div>
+        <div class="why-us-item">
+          <img src="images/9203_62583.svg" alt="IoT icon" class="why-us-icon">
+          <h3 class="why-us-item-title">For IoT Companies</h3>
+          <p class="why-us-item-text">Bring true Internet of Things architecture to orbit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="possibilities" class="section section-bg-alt">
+  <div class="container">
+    <div class="possibilities-container">
+      <div class="possibilities-title-content text-center">
+        <p class="tagline">Innovate</p>
+        <h2 class="possibilities-title">Unlock New Possibilities with Loqsat</h2>
+        <p class="possibilities-subtitle">Build next-generation solutions with Loqsat’s inter-satellite communication platform. Our tools let you connect, coordinate, and commercialize faster than ever.</p>
+      </div>
+      <div class="possibilities-grid">
+        <div class="possibility-card">
+          <img src="images/c87b53b22b5d5b951561d49e6d013d508d891710.png" alt="Space Communication" class="possibility-card-img">
+          <h3 class="possibility-card-title">Revolutionary Solutions for Space Communication</h3>
+          <p class="possibility-card-text">Deploy a unified mesh layer that enables seamless, cross-constellation satellite collaboration.</p>
+        </div>
+        <div class="possibility-card">
+          <img src="images/5eacb5caf004b4f5d11774da569b47b9c5223ca2.png" alt="Satellite as a Service" class="possibility-card-img">
+          <h3 class="possibility-card-title">Flexible Satellite-as-a-Service Offerings</h3>
+          <p class="possibility-card-text">Offer nations, universities, and research groups instant access to global space data networks.</p>
+        </div>
+        <div class="possibility-card">
+          <img src="images/c63233f93005b5f48bc770bf2e334f355d271c8e.png" alt="Communication Modules" class="possibility-card-img">
+          <h3 class="possibility-card-title">Advanced Inter-Satellite Communication Modules</h3>
+          <p class="possibility-card-text">Integrate plug-and-play modules that connect any CubeSat or nanosat to the mesh.</p>
+        </div>
+        <div class="possibility-card">
+          <img src="images/cdfc2cbcd3eee423dc7c04c53c7c489452e4cec0.png" alt="Data Marketplaces" class="possibility-card-img">
+          <h3 class="possibility-card-title">Global real-time data marketplaces</h3>
+          <p class="possibility-card-text">Enable satellites to stream, trade, and monetize earth observation, weather, or mission data on demand.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="empowering" class="section section-bg-alt">
+  <div class="container">
+    <div class="two-col-layout">
+      <div class="empowering-content">
+        <h2 class="empowering-heading">Empowering Space with Smarter Connectivity</h2>
+        <p class="empowering-text">Loqsat makes satellite communication interoperable, affordable, and intelligent.<br><br>Our goal is to build an open communication layer that connects every satellite, across missions, countries, and constellations, without complexity or high cost.</p>
+        <div class="empowering-list">
+          <div class="empowering-list-item">
+            <h4 class="empowering-item-title">Our Vision</h4>
+            <p>A unified infrastructure that makes space collaboration simple, scalable, and efficient.</p>
+          </div>
+          <div class="empowering-list-item">
+            <h4 class="empowering-item-title">Our Impact</h4>
+            <p>A global network where every satellite, regardless of origin, helps power a smarter, more connected space ecosystem.</p>
+          </div>
+        </div>
+      </div>
+      <div class="empowering-image">
+        <img src="images/1122229a8576826db5d5b80c9ecc3781b48443ac.png" alt="Empowering space connectivity" style="border-radius: 16px;">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="revolutionizing" class="section">
+  <div class="container">
+    <div class="revolutionizing-container">
+      <div class="revolutionizing-top">
+        <div class="revolutionizing-top-left">
+          <p class="tagline">Mesh</p>
+          <h2 class="revolutionizing-heading">Revolutionizing Satellite Communication</h2>
+        </div>
+        <div class="revolutionizing-top-right">
+          <p class="revolutionizing-text">Loqsat creates a real-time mesh network in orbit, letting satellites work as one system.<br><br>Satellites can now share data, assign tasks, and coordinate missions, without waiting on ground stations.</p>
+        </div>
+      </div>
+      <div class="revolutionizing-bottom-image">
+        <img src="images/3ef0d1e9151eb7ee819810117f59b1d377c11aaa.png" alt="Revolutionary satellite communication network">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="cta" class="cta-section">
+  <div class="container">
+    <div class="cta-content text-center">
+      <h2 class="cta-heading">Join the Space Mesh Movement</h2>
+      <p class="cta-text">Partner with Loqsat to connect your satellites, boost mission performance, and unlock global interoperability.</p>
+      <a href="#contact" class="btn btn-light">Learn More</a>
+    </div>
+  </div>
+</section>
+<section id="contact" class="section section-bg-alt">
+  <div class="container">
+    <div class="contact-container">
+      <div class="contact-title-content">
+        <p class="tagline">Connect</p>
+        <h2 class="contact-heading">Get in Touch</h2>
+        <p class="contact-subtitle">We'd love to hear from you!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <img src="images/9203_62911.svg" alt="Email icon" class="contact-icon">
+          <h3 class="contact-item-title">Email</h3>
+          <p class="contact-item-text">Reach out to us for inquiries or partnerships.</p>
+          <a href="mailto:founder@loqsat.com" class="contact-link">founder@loqsat.com</a>
+        </div>
+        <div class="contact-item">
+          <img src="images/9203_62919.svg" alt="Phone icon" class="contact-icon">
+          <h3 class="contact-item-title">Let’s Talk</h3>
+          <p class="contact-item-text">We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+        </div>
+        <div class="contact-item">
+          <img src="images/9203_62927.svg" alt="Location icon" class="contact-icon">
+          <h3 class="contact-item-title">Where We Build</h3>
+          <p class="contact-item-text">Based in California. Building globally.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-top">
+        <a href="#" class="footer-logo">
+          <img src="images/77d65058135d7ccb57437ecd260b11a1b6764dc2.png" alt="Company Logo">
+        </a>
+        <nav class="footer-main-links">
+          <a href="#hero">Home</a>
+          <a href="#problem">Why Loqsat</a>
+          <a href="#revolutionizing">How It Works</a>
+          <a href="#possibilities">Solutions</a>
+          <a href="#why-us">Use Cases</a>
+          <a href="#contact">Contact Us</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/loqsat/" target="_blank" rel="noopener noreferrer">
+            <img src="images/9203_62817.svg" alt="LinkedIn">
+          </a>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2025 Loqsat. All rights reserved.</p>
+        <nav class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Policy</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
